@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e1119">
-  <meta name="description" content="Edric Bijoy Paul, AI/ML engineer, Formula 1 fan, and reader. Explore my 3D avatar, bookshelf, and work.">
-  <title>Edric Bijoy Paul</title>
+  <meta name="description" content="Edric Bijoy Paul, AI/ML engineer working on LLM inference, model deployment, and NPU certification.">
+  <title>Edric Bijoy Paul | AI / ML Engineer</title>
   <link rel="icon" type="image/png" href="./assets/favicon.png">
   <link rel="stylesheet" href="./styles.css">
   <script src="./main.js" type="module"></script>
@@ -16,11 +16,11 @@
     <div class="wrap header-inner">
       <a class="wordmark" href="#top"><span class="race-stripes" aria-hidden="true"></span> Edric<span class="dot">.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#bookshelf">Bookshelf</a>
-        <a href="#cafes">Places</a>
         <a href="#work">Work</a>
+        <a href="#contact">Profiles</a>
+        <a href="#bookshelf">Personal</a>
       </nav>
-      <a class="header-contact" href="#contact">Contact</a>
+      <a class="header-github" href="https://github.com/edricccx">GitHub</a>
     </div>
   </header>
 
@@ -29,10 +29,10 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="signal-line" aria-hidden="true"></span> AI / ML Engineer</p>
         <h1 id="hero-title">Edric<span class="dot">.</span><span class="surname">Bijoy Paul</span></h1>
-        <p class="intro">I make language models run faster. Away from the GPU, it’s Formula 1, anime, and whatever book I’m halfway through.</p>
+        <p class="intro">I make language models run faster. My work spans GPU and NPU inference, model deployment, and certification.</p>
         <div class="hero-links">
-          <a class="button primary" href="#bookshelf">Browse my shelf</a>
-          <a class="text-link" href="#work">Engineering work</a>
+          <a class="button primary" href="#work">Engineering work</a>
+          <a class="text-link" href="#contact">View profiles</a>
         </div>
       </div>
 
@@ -67,97 +67,6 @@
             <button type="button" data-mode="race" aria-pressed="false">Race night</button>
           </div>
           <p id="mode-note">Photo-inspired collectible</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="books-section section wrap" id="bookshelf" aria-labelledby="books-title">
-      <div class="section-top">
-        <div>
-          <p class="eyebrow"><span class="signal-line" aria-hidden="true"></span> Reading log</p>
-          <h2 id="books-title">My bookshelf</h2>
-        </div>
-        <p>Two Uketsu mysteries down. Now reading Steinbeck. Pick a spine to pull a book off the shelf.</p>
-      </div>
-      <div class="books-layout">
-        <div class="shelf" aria-label="Choose a book">
-          <div class="shelf-inside">
-            <button class="book-spine houses" type="button" data-book="houses" aria-pressed="false" aria-controls="book-houses">
-              <span class="spine-name">Strange Houses</span><span class="spine-author">Uketsu</span><span class="spine-art plan" aria-hidden="true"></span>
-            </button>
-            <button class="book-spine pictures" type="button" data-book="pictures" aria-pressed="false" aria-controls="book-pictures">
-              <span class="spine-name">Strange Pictures</span><span class="spine-author">Uketsu</span><span class="spine-art picture" aria-hidden="true"></span>
-            </button>
-            <button class="book-spine eden" type="button" data-book="eden" aria-pressed="true" aria-controls="book-eden">
-              <span class="spine-name">East of Eden</span><span class="spine-author">John Steinbeck</span><span class="spine-art hills" aria-hidden="true"></span>
-            </button>
-            <div class="shelf-divider" aria-hidden="true"></div>
-          </div>
-          <div class="shelf-edge" aria-hidden="true"></div>
-        </div>
-        <div class="book-detail" aria-live="polite">
-          <article id="book-houses" data-book-panel="houses" hidden>
-            <p class="book-status">Finished recently</p>
-            <h3>Strange Houses</h3>
-            <p class="book-author">Uketsu</p>
-            <p>A house’s floor plan kicks off a Japanese mystery built around its most unsettling rooms.</p>
-            <a class="text-link" href="https://pushkinpress.com/book/strange-houses/">Publisher details</a>
-          </article>
-          <article id="book-pictures" data-book-panel="pictures" hidden>
-            <p class="book-status">Finished recently</p>
-            <h3>Strange Pictures</h3>
-            <p class="book-author">Uketsu</p>
-            <p>Drawings link a series of eerie mysteries. The images are part of the puzzle.</p>
-            <a class="text-link" href="https://pushkinpress.com/book/strange-pictures/">Publisher details</a>
-          </article>
-          <article id="book-eden" data-book-panel="eden">
-            <p class="book-status"><span class="reading-dot" aria-hidden="true"></span> Currently reading</p>
-            <h3>East of Eden</h3>
-            <p class="book-author">John Steinbeck</p>
-            <p>Two families, several generations, and the California valley they call home.</p>
-            <a class="text-link" href="https://www.penguinrandomhouse.com/books/541274/east-of-eden-by-john-steinbeck/">Publisher details</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="cafes-section" id="cafes" aria-labelledby="cafes-title">
-      <div class="cafes-layout wrap">
-        <div class="cafe-heading">
-          <p class="eyebrow"><span class="signal-line" aria-hidden="true"></span> Bengaluru</p>
-          <h2 id="cafes-title">Cafés &amp;<br> bookshops</h2>
-          <p>Places I’ve visited for coffee, food, and books.</p>
-          <div class="coffee-mark" aria-hidden="true"><i></i><span></span></div>
-        </div>
-        <div class="cafe-notebook">
-          <div class="place-filters" role="group" aria-label="Filter places">
-            <button type="button" data-place-filter="all" aria-pressed="true">All</button>
-            <button type="button" data-place-filter="cafe" aria-pressed="false">Food &amp; coffee</button>
-            <button type="button" data-place-filter="bookshop" aria-pressed="false">Bookshops</button>
-          </div>
-          <ul id="cafe-list" class="cafe-list">
-            <li data-place-type="cafe"><strong>Toast House</strong><p>Restaurant</p></li>
-            <li data-place-type="bookshop"><strong>Blossom Book House</strong><p>Bookshop · Church Street</p></li>
-            <li data-place-type="cafe"><strong>Amintiri</strong><p>Café · Church Street</p></li>
-            <li data-place-type="cafe"><strong>The Hole in the Wall Café</strong><p>Café</p></li>
-            <li data-place-type="bookshop"><strong>Bookworm</strong><p>Bookshop</p></li>
-            <li data-place-type="cafe"><strong>Dyu Art Café</strong><p>Café</p></li>
-            <li data-place-type="bookshop"><strong>Champaca Bookstore</strong><p>Bookshop</p></li>
-            <li data-place-type="cafe"><strong>Alpaca</strong><p>Chocolate café</p></li>
-            <li data-place-type="cafe"><strong>Ner.lu Café</strong><p>Café</p></li>
-          </ul>
-          <details class="cafe-add">
-            <summary>Add a visit</summary>
-            <form id="cafe-form">
-              <label>Place name<input name="place" maxlength="80" required autocomplete="off"></label>
-              <label>Type<select name="type"><option value="cafe">Food &amp; coffee</option><option value="bookshop">Bookshop</option></select></label>
-              <label>Neighbourhood <span>(optional)</span><input name="area" maxlength="80" autocomplete="off"></label>
-              <label>What I remember <span>(optional)</span><textarea name="note" maxlength="240" rows="2"></textarea></label>
-              <button class="button primary" type="submit">Save visit</button>
-            </form>
-          </details>
-          <p class="local-note">New visits are saved in this browser.</p>
-          <p id="cafe-status" class="visually-hidden" role="status"></p>
         </div>
       </div>
     </section>
@@ -215,13 +124,120 @@
       <ul><li>Project one <span>Coming soon</span></li><li>Project two <span>Coming soon</span></li></ul>
     </section>
 
-    <footer class="contact" id="contact">
-      <div class="wrap contact-inner">
-        <div><h2>Say hello</h2><p>Edric Bijoy Paul</p></div>
-        <div class="contact-links"><a class="button primary" href="https://linkedin.com/in/edricbijoypaul">LinkedIn</a><a class="button outline" href="https://github.com/edricccx">GitHub</a></div>
+    <section class="profiles wrap" id="contact" aria-labelledby="profiles-title">
+      <h2 id="profiles-title">Profiles</h2>
+      <ul class="profile-links">
+        <li><a href="https://github.com/edricccx"><strong>GitHub</strong><span>edricccx</span></a></li>
+        <li><a href="https://linkedin.com/in/edricbijoypaul"><strong>LinkedIn</strong><span>edricbijoypaul</span></a></li>
+        <li><a href="https://x.com/Vectorknownased"><strong>X</strong><span>@Vectorknownased</span></a></li>
+        <li><a href="https://www.instagram.com/_edriccc_/?hl=en"><strong>Instagram</strong><span>@_edriccc_</span></a></li>
+      </ul>
+    </section>
+
+    <section class="books-section section wrap" id="bookshelf" aria-labelledby="books-title">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow"><span class="signal-line" aria-hidden="true"></span> Reading log</p>
+          <h2 id="books-title">My bookshelf</h2>
+        </div>
+        <p>Two Uketsu mysteries down. Now reading Steinbeck. Pick a spine to pull a book off the shelf.</p>
       </div>
-      <div class="wrap footer-bottom"><a href="https://github.com/patch-gg/pixelfx">Start-light effects by PixelFX</a><a href="#top">Back to top</a></div>
-    </footer>
+      <div class="books-layout">
+        <div class="shelf" aria-label="Choose a book">
+          <div class="shelf-inside">
+            <button class="book-spine houses" type="button" data-book="houses" aria-label="Strange Houses by Uketsu" aria-pressed="false" aria-controls="book-houses">
+              <img src="./assets/books/strange-houses-spine.webp" alt="" width="96" height="1000" loading="lazy">
+            </button>
+            <button class="book-spine pictures" type="button" data-book="pictures" aria-label="Strange Pictures by Uketsu" aria-pressed="false" aria-controls="book-pictures">
+              <img src="./assets/books/strange-pictures-spine.webp" alt="" width="107" height="1000" loading="lazy">
+            </button>
+            <button class="book-spine eden" type="button" data-book="eden" aria-label="East of Eden by John Steinbeck" aria-pressed="true" aria-controls="book-eden">
+              <img src="./assets/books/east-of-eden-spine.webp" alt="" width="125" height="620" loading="lazy">
+            </button>
+            <div class="shelf-divider" aria-hidden="true"></div>
+          </div>
+          <div class="shelf-edge" aria-hidden="true"></div>
+        </div>
+        <div class="book-detail" aria-live="polite">
+          <article id="book-houses" data-book-panel="houses" hidden>
+            <img class="book-cover" src="./assets/books/strange-houses-cover.webp" alt="" loading="lazy">
+            <div class="book-copy">
+              <p class="book-status">Finished recently</p>
+              <h3>Strange Houses</h3>
+              <p class="book-author">Uketsu</p>
+              <p>A house’s floor plan kicks off a Japanese mystery built around its most unsettling rooms.</p>
+              <a class="text-link" href="https://pushkinpress.com/book/strange-houses/">Publisher details</a>
+            </div>
+          </article>
+          <article id="book-pictures" data-book-panel="pictures" hidden>
+            <img class="book-cover" src="./assets/books/strange-pictures-cover.webp" alt="" loading="lazy">
+            <div class="book-copy">
+              <p class="book-status">Finished recently</p>
+              <h3>Strange Pictures</h3>
+              <p class="book-author">Uketsu</p>
+              <p>Drawings link a series of eerie mysteries. The images are part of the puzzle.</p>
+              <a class="text-link" href="https://pushkinpress.com/book/strange-pictures-2/">Publisher details</a>
+            </div>
+          </article>
+          <article id="book-eden" data-book-panel="eden">
+            <img class="book-cover" src="./assets/books/east-of-eden-cover.webp" alt="" loading="lazy">
+            <div class="book-copy">
+              <p class="book-status"><span class="reading-dot" aria-hidden="true"></span> Currently reading</p>
+              <h3>East of Eden</h3>
+              <p class="book-author">John Steinbeck</p>
+              <p>Two families, several generations, and the California valley they call home.</p>
+              <a class="text-link" href="https://www.penguinrandomhouse.com/books/541274/east-of-eden-by-john-steinbeck/9780143129486/">Publisher details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cafes-section" id="cafes" aria-labelledby="cafes-title">
+      <div class="cafes-layout wrap">
+        <div class="cafe-heading">
+          <p class="eyebrow"><span class="signal-line" aria-hidden="true"></span> Bengaluru</p>
+          <h2 id="cafes-title">Cafés &amp;<br> bookshops</h2>
+          <p>Places I’ve visited for coffee, food, and books.</p>
+          <div class="coffee-mark" aria-hidden="true"><i></i><span></span></div>
+        </div>
+        <div class="cafe-notebook">
+          <div class="place-filters" role="group" aria-label="Filter places">
+            <button type="button" data-place-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-place-filter="cafe" aria-pressed="false">Food &amp; coffee</button>
+            <button type="button" data-place-filter="bookshop" aria-pressed="false">Bookshops</button>
+          </div>
+          <ul id="cafe-list" class="cafe-list">
+            <li data-place-type="cafe"><strong>Toast House</strong><p>Restaurant</p></li>
+            <li data-place-type="bookshop"><strong>Blossom Book House</strong><p>Bookshop · Church Street</p></li>
+            <li data-place-type="cafe"><strong>Amintiri</strong><p>Café · Church Street</p></li>
+            <li data-place-type="cafe"><strong>The Hole in the Wall Café</strong><p>Café</p></li>
+            <li data-place-type="bookshop"><strong>Bookworm</strong><p>Bookshop</p></li>
+            <li data-place-type="cafe"><strong>Dyu Art Café</strong><p>Café</p></li>
+            <li data-place-type="bookshop"><strong>Champaca Bookstore</strong><p>Bookshop</p></li>
+            <li data-place-type="cafe"><strong>Alpaca</strong><p>Chocolate café</p></li>
+            <li data-place-type="cafe"><strong>Ner.lu Café</strong><p>Café</p></li>
+          </ul>
+          <details class="cafe-add">
+            <summary>Add a visit</summary>
+            <form id="cafe-form">
+              <label>Place name<input name="place" maxlength="80" required autocomplete="off"></label>
+              <label>Type<select name="type"><option value="cafe">Food &amp; coffee</option><option value="bookshop">Bookshop</option></select></label>
+              <label>Neighbourhood <span>(optional)</span><input name="area" maxlength="80" autocomplete="off"></label>
+              <label>What I remember <span>(optional)</span><textarea name="note" maxlength="240" rows="2"></textarea></label>
+              <button class="button primary" type="submit">Save visit</button>
+            </form>
+          </details>
+          <p class="local-note">New visits are saved in this browser.</p>
+          <p id="cafe-status" class="visually-hidden" role="status"></p>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bottom"><a href="https://github.com/patch-gg/pixelfx">Start-light effects by PixelFX</a><a href="#top">Back to top</a></div>
+  </footer>
 </body>
 </html>
