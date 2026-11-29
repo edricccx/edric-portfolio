@@ -1,53 +1,3 @@
-const motion = matchMedia("(prefers-reduced-motion: reduce)");
-const avatar = document.querySelector(".avatar");
-const avatarCanvas = document.querySelector("#avatar-canvas");
-const poster = document.querySelector(".avatar-poster");
-const avatarCaption = document.querySelector("#avatar-caption");
-const modeNote = document.querySelector("#mode-note");
-const turnControls = document.querySelector(".turn-controls");
-const modeButtons = Array.from(document.querySelectorAll(".mode-controls button"));
-const raceControl = document.querySelector(".race-control");
-const modeNotes = {
-  studio: "Photo-inspired collectible",
-  anime: "Cel-shaded portrait",
-  race: "Formula 1 · Max Verstappen fan",
-};
-let viewer;
-
-function showAvatar(available) {
-  poster.hidden = available;
-  avatarCanvas.hidden = !available;
-  turnControls.hidden = !available;
-  avatar.dataset.avatarReady = String(available);
-  avatarCaption.textContent = available ? "Drag to rotate" : "Still preview";
-  if (available) viewer.measure();
-}
-
-for (const button of modeButtons) {
-  button.addEventListener("click", () => {
-    const { mode } = button.dataset;
-    avatar.dataset.mode = mode;
-    for (const option of modeButtons) option.setAttribute("aria-pressed", String(option === button));
-    raceControl.hidden = mode !== "race";
-    modeNote.textContent = modeNotes[mode];
-    viewer?.setMode(mode);
-  });
-}
-avatarCaption.textContent = "Loading 3D portrait";
-avatarCanvas.addEventListener("webglcontextlost", () => showAvatar(false));
-avatarCanvas.addEventListener("webglcontextrestored", () => showAvatar(true));
-
-import("./avatar-view.js")
-  .then(({ mountAvatar }) => {
-    viewer = mountAvatar(avatarCanvas, motion);
-    viewer.setMode(avatar.dataset.mode);
-    showAvatar(true);
-    for (const button of turnControls.querySelectorAll("button")) {
-      button.addEventListener("click", () => viewer.turn(Number(button.dataset.turn)));
-    }
-  })
-  .catch(() => showAvatar(false));
-
 const bookButtons = Array.from(document.querySelectorAll("[data-book]"));
 const books = Array.from(document.querySelectorAll("[data-book-panel]"));
 function selectBook(button) {
@@ -162,6 +112,7 @@ cafeForm.addEventListener("submit", (event) => {
 });
 cafeForm.elements.place.addEventListener("input", () => cafeForm.elements.place.setCustomValidity(""));
 
+const motion = matchMedia("(prefers-reduced-motion: reduce)");
 const startButton = document.querySelector(".start-button");
 const startLabel = startButton.querySelector(".start-label");
 const lights = Array.from(startButton.querySelectorAll("i"));
@@ -206,3 +157,5 @@ startButton.addEventListener("click", async () => {
     startButton.removeAttribute("aria-disabled");
   }, 780);
 });
+
+document.querySelector(".race-control").hidden = false;
