@@ -4,28 +4,16 @@
 
 # Edric Bijoy Paul
 
-**AI / ML Engineer** · LLM Inference · Model Optimization · Qualcomm NPU Certification  
+**AI / ML Engineer** · LLM Inference · Model Optimization · NPU Certification  
 Bengaluru, India · Engineer (Consultant) at **Qualcomm (via TCS)**
 
 <p>
-  <a href="https://edricccx.github.io/edric-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-edricccx.github.io-ff8245?style=flat-square&labelColor=0e1119" alt="Live Portfolio" />
-  </a>
-  <a href="./dist/assets/edric-bijoy-paul-resume.pdf">
-    <img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-262d3d?style=flat-square&labelColor=0e1119" alt="Résumé PDF" />
-  </a>
-  <a href="https://linkedin.com/in/edricbijoypaul">
-    <img src="https://img.shields.io/badge/LinkedIn-edricbijoypaul-262d3d?style=flat-square&labelColor=0e1119" alt="LinkedIn" />
-  </a>
-  <a href="mailto:edricbpaul@gmail.com">
-    <img src="https://img.shields.io/badge/Email-edricbpaul%40gmail.com-262d3d?style=flat-square&labelColor=0e1119" alt="Email" />
-  </a>
-  <a href="https://github.com/edricccx">
-    <img src="https://img.shields.io/badge/GitHub-edricccx-262d3d?style=flat-square&labelColor=0e1119" alt="GitHub" />
-  </a>
-  <a href="https://x.com/Vectorknownased">
-    <img src="https://img.shields.io/badge/X-%40Vectorknownased-262d3d?style=flat-square&labelColor=0e1119" alt="X" />
-  </a>
+  <a href="https://edricccx.github.io/edric-portfolio/"><img src="https://img.shields.io/badge/Portfolio-ff8245?style=flat-square" alt="Live Portfolio" /></a>
+  <a href="./dist/assets/edric-bijoy-paul-resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9_PDF-262d3d?style=flat-square" alt="Résumé PDF" /></a>
+  <a href="https://linkedin.com/in/edricbijoypaul"><img src="https://img.shields.io/badge/LinkedIn-262d3d?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:edricbpaul@gmail.com"><img src="https://img.shields.io/badge/Email-262d3d?style=flat-square" alt="Email" /></a>
+  <a href="https://github.com/edricccx"><img src="https://img.shields.io/badge/GitHub-262d3d?style=flat-square" alt="GitHub" /></a>
+  <a href="https://x.com/Vectorknownased"><img src="https://img.shields.io/badge/X-262d3d?style=flat-square" alt="X" /></a>
 </p>
 
 </div>
@@ -38,7 +26,7 @@ I make language models run faster. My work spans GPU and NPU inference, model op
 
 | **66%** | **70+** | **40%** | **60%** |
 | :---: | :---: | :---: | :---: |
-| Faster model certification<br>*(3 weeks → 1 week)* | Models certified per release<br>*(Qualcomm EP builds)* | Higher LLM inference throughput<br>*(Ray + vLLM)* | Less VRAM for Llama 3 70B<br>*(PagedAttention + CPU offload)* |
+| Faster certification<br>*(3 wks → 1 wk)* | Models / release<br>*(Qualcomm EP)* | Higher throughput<br>*(Ray + vLLM)* | Less VRAM<br>*(Llama 3 70B)* |
 
 ## Experience
 
@@ -102,12 +90,12 @@ This repository hosts the static source for Edric Bijoy Paul's portfolio website
 
 ```text
 .
-├── .github/workflows/deploy.yml  # GitHub Actions workflow for GitHub Pages
+├── .github/workflows/deploy.yml  # Pages deploy workflow
 ├── dist/
-│   ├── index.html                # Main portfolio page
-│   ├── styles.css                # Styling and responsive layout
-│   ├── main.js                   # Interactive bookshelf & Bengaluru cafés log
-│   ├── .nojekyll                 # Disables Jekyll processing on GitHub Pages
+│   ├── index.html                # Main page
+│   ├── styles.css                # Layout & theme
+│   ├── main.js                   # Bookshelf & cafés log
+│   ├── .nojekyll                 # Disable Jekyll
 │   └── assets/
 │       ├── edric-bijoy-paul-resume.pdf
 │       ├── edric-icon.png
