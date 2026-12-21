@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e1119">
-  <meta name="description" content="Edric Bijoy Paul, AI/ML engineer working on LLM inference, model deployment, and NPU certification.">
+  <meta name="description" content="Edric Bijoy Paul, AI/ML engineer working on LLM inference, model optimization, and Qualcomm NPU certification.">
   <title>Edric Bijoy Paul | AI / ML Engineer</title>
   <link rel="icon" type="image/png" href="./assets/edric-icon.png">
   <link rel="stylesheet" href="./styles.css">
@@ -17,6 +17,7 @@
       <a class="wordmark" href="#top">Edric<span class="dot">.</span></a>
       <nav aria-label="Main navigation">
         <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
         <a href="#bookshelf">Personal</a>
       </nav>
@@ -31,7 +32,7 @@
         <h1 id="hero-title">Edric<span class="dot">.</span><span class="surname">Bijoy Paul</span></h1>
       </div>
       <div class="hero-copy">
-        <p class="intro">I make language models run faster. My work spans GPU and NPU inference, model deployment, and certification.</p>
+        <p class="intro">I make language models run faster. My work spans GPU and NPU inference, model optimization, and Qualcomm NPU certification.</p>
         <div class="hero-links">
           <a class="button primary" href="./assets/edric-bijoy-paul-resume.pdf" target="_blank" rel="noopener">View résumé</a>
           <a class="text-link" href="#work">Engineering work</a>
@@ -42,54 +43,73 @@
     <section class="section wrap work-section" id="work" aria-labelledby="work-title">
       <div class="section-top">
         <div><p class="eyebrow"><span class="signal-line" aria-hidden="true"></span> AI / ML</p><h2 id="work-title">Engineering work</h2></div>
-        <p>I work on inference speed, model deployment, and NPU certification.</p>
+        <p>I work on LLM inference, model optimization, and Qualcomm NPU certification.</p>
       </div>
       <dl class="impact" aria-label="Engineering results">
+        <div><dt>Faster model certification</dt><dd>66<span>%</span></dd></div>
         <div><dt>Models certified per release</dt><dd>70<span>+</span></dd></div>
         <div><dt>Higher inference throughput</dt><dd>40<span>%</span></dd></div>
         <div><dt>Less VRAM for Llama 3 70B</dt><dd>60<span>%</span></dd></div>
       </dl>
       <div class="work-details">
         <details open>
-          <summary><span><strong>Qualcomm</strong><small>Engineer (Consultant) via TCS</small></span><time datetime="2026-01">Jan 2026 – Present</time></summary>
+          <summary><span><strong>Qualcomm</strong><small>Engineer (Consultant) via TCS · Bengaluru, India</small></span><time datetime="2026-01">Jan 2026 – Present</time></summary>
           <ul>
-            <li>Certify 70+ AI models per release for the Qualcomm Execution Provider, working with Microsoft to validate compatibility and benchmark NPUs.</li>
-            <li>Built 10+ automated validation cases in Axiom and onboarded 5+ models for sustained stress testing.</li>
-            <li>Building an NPU usage and model deployment monitor for workloads across 10+ applications.</li>
+            <li>Cut manual model certification time by 66% (from 3 weeks to 1 week) across multiple Product Lines (PLs) and prototype devices by engineering end-to-end certification automation pipelines and 10+ Axiom test use cases for proprietary Microsoft models on Qualcomm chipsets.</li>
+            <li>Certify 70+ open-source and proprietary Microsoft AI models per release across candidate Qualcomm Execution Provider (EP) builds, validating parameter accuracy, model generation integrity, and target binary compliance against performance benchmarks.</li>
+            <li>Build cross-vendor AI application automation workflows to execute end-to-end workloads and verify reliable AI feature offloading to the Qualcomm NPU.</li>
+            <li>Onboarded 5+ Qualcomm models for extended-iteration NPU stress testing to surface stability and performance regressions pre-release; developing an NPU usage tracking and deployment monitoring system to audit AI workloads across 10+ applications.</li>
           </ul>
         </details>
         <details>
-          <summary><span><strong>Tata Consultancy Services</strong><small>System Engineer</small></span><time datetime="2025-01">Jan 2025 – Jan 2026</time></summary>
+          <summary><span><strong>Tata Consultancy Services</strong><small>System Engineer · Bengaluru, India</small></span><time datetime="2025-01">Jan 2025 – Jan 2026</time></summary>
           <ul>
-            <li>Designed distributed inference architectures and reduced multi-node GPU latency by 25%.</li>
-            <li>Increased throughput by 40% using tensor parallelism, quantization, and distributed Ray serving.</li>
-            <li>Reduced Llama 3 70B VRAM use by 60% with vLLM, CPU offloading, and paged attention.</li>
-            <li>Benchmarked over 20 LLMs and profiled WinML and quantization across NVIDIA and Qualcomm hardware.</li>
+            <li>Increased LLM inference throughput by 40% using tensor parallelism, AWQ and GGUF quantization, and distributed serving with Ray and vLLM.</li>
+            <li>Reduced VRAM consumption by 60% for Llama 3 70B deployment by implementing vLLM with PagedAttention and CPU offloading.</li>
+            <li>Engineered a multi-node GPU clustering framework across 2+ nodes for cross-system model inference, optimizing inter-node communication protocols to cut latency by 25% and meet client SLAs.</li>
+            <li>Benchmarked 20+ LLMs across prompt templates and context windows to establish grading metrics for code summarization; evaluated Llama 3.2 1B across AWQ, bitsandbytes, and FP8 quantization while profiling WinML performance on NVIDIA GPUs and Qualcomm NPUs.</li>
+            <li>Authored distributed LLM inference architectures for enterprise-scale RFP cycles, designing high-performance multi-node GPU serving solutions for client proposals.</li>
           </ul>
         </details>
         <details>
-          <summary><span><strong>Skills</strong><small>Specializations, frameworks, and infrastructure</small></span></summary>
+          <summary><span><strong>Technical skills</strong><small>Inference, optimization, frameworks, and hardware</small></span></summary>
           <dl class="work-list">
-            <div><dt>Specializations</dt><dd>LLM optimization, distributed inference, NPU deployment, quantization, retrieval-augmented generation, computer vision</dd></div>
-            <div><dt>Language &amp; frameworks</dt><dd>Python, PyTorch, Hugging Face, vLLM, TensorRT, DeepSpeed, LangChain, LlamaIndex</dd></div>
-            <div><dt>Infrastructure &amp; storage</dt><dd>Docker, Ray, SLURM, CUDA, Git, Neo4j, FAISS, Chroma</dd></div>
+            <div><dt>LLM Inference &amp; Serving</dt><dd>vLLM, TensorRT, Ray, DeepSpeed, PagedAttention, CPU Offloading, Distributed Inference</dd></div>
+            <div><dt>Model Optimization</dt><dd>AWQ, GGUF, FP8, bitsandbytes, Tensor Parallelism, Model Quantization, Benchmarking</dd></div>
+            <div><dt>ML &amp; AI Frameworks</dt><dd>Python, PyTorch, Hugging Face Transformers, LangChain, LlamaIndex, YOLOv5</dd></div>
+            <div><dt>Hardware, Edge AI &amp; Systems</dt><dd>Qualcomm Execution Provider (EP), NPU Deployment, WinML, CUDA, Docker, SLURM, Git, Axiom, Neo4j, FAISS, Chroma</dd></div>
           </dl>
         </details>
         <details>
-          <summary><span><strong>Education &amp; credentials</strong><small>Degree, certifications, and TEDx</small></span></summary>
+          <summary><span><strong>Education &amp; credentials</strong><small>Degree, certifications, and leadership</small></span></summary>
           <ul>
-            <li>B.Tech, Computer Science and Engineering, Federal Institute of Science and Technology (2020–2024)</li>
-            <li>Natural Language Processing Specialization, DeepLearning.AI</li>
-            <li>Deep Learning Fundamentals, NVIDIA</li>
-            <li>Curation Head, TEDxFISAT. Led a six-person team in speaker curation and content development.</li>
+            <li>Bachelor of Technology, Computer Science and Engineering — Federal Institute of Science and Technology, Kerala, India (2020–2024)</li>
+            <li>Natural Language Processing Specialization — DeepLearning.AI</li>
+            <li>Deep Learning Fundamentals — NVIDIA</li>
+            <li>Curation Head, TEDxFISAT — Led a 6-member team managing speaker curation and content development.</li>
           </ul>
         </details>
       </div>
     </section>
 
     <section class="projects wrap" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Personal projects</h2>
-      <ul><li>Project one <span>Coming soon</span></li><li>Project two <span>Coming soon</span></li></ul>
+      <h2 id="projects-title">Projects</h2>
+      <ul>
+        <li>
+          <div class="project-head">
+            <strong>Visual Scripter</strong>
+            <span class="project-stack">Python · Django · PyTorch · LangChain</span>
+          </div>
+          <p>Built automated YouTube video summarization using Transformers and sentence embeddings, integrating LangChain-based semantic captioning and transcript chunking for long-form video processing.</p>
+        </li>
+        <li>
+          <div class="project-head">
+            <strong>Signify-ASL (Sign Language Recognition)</strong>
+            <span class="project-stack">Python · PyTorch · Flask · YOLOv5</span>
+          </div>
+          <p>Fine-tuned YOLOv5x6 for ASL detection on a curated dataset of ~10,000 manually labeled images, evaluating robustness across diverse lighting and background conditions to improve real-world accuracy.</p>
+        </li>
+      </ul>
     </section>
 
     <section class="profiles wrap" id="contact" aria-labelledby="contact-title">
