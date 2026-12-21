@@ -73,7 +73,7 @@ AI/ML engineer with nearly 2 years of experience optimizing and deploying LLMs a
 
 ## Beyond Code
 
-- **Currently reading:** *East of Eden* — John Steinbeck *(recently finished Strange Houses and Strange Pictures by Uketsu)*
+- **Currently reading:** *East of Eden* — John Steinbeck *(finished Tuesdays with Morrie by Mitch Albom, plus Strange Houses and Strange Pictures by Uketsu)*
 - **Bengaluru log:** Tracking favorite cafés and bookshops across the city on the [portfolio site](https://edricccx.github.io/edric-portfolio/#cafes)
 
 ## Connect
