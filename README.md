@@ -13,7 +13,7 @@ Bengaluru, India · Engineer (Consultant) at **Qualcomm (via TCS)**
   <a href="https://linkedin.com/in/edricbijoypaul"><img src="https://img.shields.io/badge/LinkedIn-262d3d?style=flat-square" alt="LinkedIn" /></a>
   <a href="mailto:edricbpaul@gmail.com"><img src="https://img.shields.io/badge/Email-262d3d?style=flat-square" alt="Email" /></a>
   <a href="https://github.com/edricccx"><img src="https://img.shields.io/badge/GitHub-262d3d?style=flat-square" alt="GitHub" /></a>
-  <a href="https://x.com/Vectorknownased"><img src="https://img.shields.io/badge/X-262d3d?style=flat-square" alt="X" /></a>
+  <a href="https://x.com/3driccc"><img src="https://img.shields.io/badge/X-262d3d?style=flat-square" alt="X" /></a>
 </p>
 
 </div>
@@ -77,7 +77,7 @@ I make language models run faster. My work spans GPU and NPU inference, model op
 
 ## Connect
 
-[Portfolio](https://edricccx.github.io/edric-portfolio/) · [Résumé (PDF)](./dist/assets/edric-bijoy-paul-resume.pdf) · [Email](mailto:edricbpaul@gmail.com) · [GitHub](https://github.com/edricccx) · [LinkedIn](https://linkedin.com/in/edricbijoypaul) · [X](https://x.com/Vectorknownased) · [Instagram](https://www.instagram.com/_edriccc_/?hl=en)
+[Portfolio](https://edricccx.github.io/edric-portfolio/) · [Résumé (PDF)](./dist/assets/edric-bijoy-paul-resume.pdf) · [Email](mailto:edricbpaul@gmail.com) · [GitHub](https://github.com/edricccx) · [LinkedIn](https://linkedin.com/in/edricbijoypaul) · [X](https://x.com/3driccc) · [Instagram](https://www.instagram.com/_edriccc_/?hl=en)
 
 ---
 
